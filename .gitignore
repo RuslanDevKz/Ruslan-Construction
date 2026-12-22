@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vercel/
+.netlify/
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.log
