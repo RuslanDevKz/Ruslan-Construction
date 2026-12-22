@@ -42,3 +42,5 @@
   .hero>.hero-note:not(.hero-note-mobile){display:none}
   .hero-note-mobile{position:static;display:flex;width:max-content;max-width:100%;margin-top:14px;padding:10px 13px;backdrop-filter:blur(10px)}
 }
+
+.nav>button:not(.mobile-book):not(.mobile-callback){font-weight:700}
